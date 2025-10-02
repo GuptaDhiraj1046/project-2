@@ -1,0 +1,43 @@
+body{
+display:flex;
+align-items:center;
+justify-content: center;
+background:red;
+}
+.container{
+    background-color:darkgrey;
+    padding: 15px;
+    border-radius: 10px;
+    width:60%;
+}
+.registration{
+    font-family: algerian;
+    text-align: center;
+    border-bottom: 3px dashed red;
+    font-size: 30px;
+}
+form.container2{
+display: flex;
+flex-wrap: wrap;
+
+}
+form.container2 .inputbox{
+    
+font-family:book man old style;
+font-size:10px;
+}
+form.container2.inputbox .inputbox{
+    height: 45px;
+    width: 100%;
+    
+}
+.lastinput{
+    width:100%;
+    text-align: center;
+    font-size: 25px;
+    background-color:blue;
+    color:white;
+    border:none;
+    height:1cm;
+    font-family:none;
+}

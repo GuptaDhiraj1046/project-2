@@ -1,0 +1,119 @@
+
+.apple-img{
+width: 50px;
+height: 30px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-family: inter;
+    
+}
+.li{
+    margin-left: 29px;
+    margin-right:26px;
+    font-size: 13px;
+}
+.navbar2-img{
+    margin-left: 80px;
+}
+.strip{
+    background-color: #f5f5f7;
+}
+.ipad-text{
+    font-size: 5rem;
+    margin:75px 0;
+    float: left;
+}
+#touch-text{
+    font-size: 2rem;
+    margin:75px 0px;
+    float: right;
+}
+video{
+width: 100%;
+height: 800px;
+border: none;
+border-radius: 50px;
+object-fit: cover;
+}
+.card{
+    width:25%;
+    height: 700px;
+    object-fit: contain;
+    border: none;
+}
+.card-img{
+    border-radius: 25px;
+    position: relative;
+}
+.card-head{
+    position: absolute;
+    color: #f5f5f7;
+    font-family: inter;
+}
+.card-text{
+    position: absolute;
+    color: #f5f5f7;
+    font-family: inter;
+    margin-top: 57px;
+}
+.buy-card{
+    background-color: #f5f5f7;
+    margin-top: 100px;
+}
+.buy-adjust{
+    width:20%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.text-buy-card{
+
+    text-align: center;
+    width: 100%;
+    color: red;
+    margin-top: 20px;
+}
+.blue-btn{
+    width: 150px;
+    height: 45px;
+    border-radius: 30px;
+    border: none;
+    background-color: #0071e3;
+    color: #ffffff;
+    margin: 30px;
+    font-size: 18px;
+    
+}
+.down-border{
+    border-bottom: 1px solid black;
+}
+.pencil-key{
+width: 48%;
+height: 650px;
+background-color: white;
+border-radius: 30px;
+
+}
+.card-small-box{
+    width: 24%;
+    height: 300px;
+    background-color: white;
+    border-radius: 30px;
+}
+.card-iphone-ipad{
+    width: 80%;
+    height: 700px;
+    background-color: #f5f5f7;
+    border-radius: 30px;
+    object-fit: cover;
+}
+.border-footer{
+    border-bottom: 1px solid black;
+}
+.width-box-bottom{
+    width:11%;
+}

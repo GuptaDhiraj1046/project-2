@@ -1,0 +1,19 @@
+body{
+background-color:purple;
+color: white;
+align-items: center;
+float: center;
+}
+
+#outer{
+height:350px;
+width:700px;
+border: 1px solid black;
+align-content: center;
+justify-content:center;
+border-radius:10px 10px 10px 10px;
+box-shadow: 3px;
+}
+textarea{
+    border-radius:20px 20px 20px 20px;
+}

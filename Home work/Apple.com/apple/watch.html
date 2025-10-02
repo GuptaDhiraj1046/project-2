@@ -1,0 +1,1071 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Bootstrap demo</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+            crossorigin="anonymous"
+        >
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+            integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        >
+        <style>
+        /* Hide the default time display */
+        #myVideo::-webkit-media-controls-timeline,
+        #myVideo::-webkit-media-controls-current-time-display,
+        #myVideo::-webkit-media-controls-time-remaining-display,
+        #myVideo::-webkit-media-controls-fullscreen-button,
+        #myVideo::-webkit-media-controls-panel,
+        #myVideo::-webkit-media-controls-volume-slider-container,
+        #myVideo::-webkit-media-controls-playback-rate-button {
+            display: none;
+        }
+
+        /* Hide the zoom out button */
+        #myVideo::-webkit-media-controls-fullscreen-button {
+            display: none;
+        }
+
+        /* Hide the three-dot (more options) button */
+        #myVideo::-webkit-media-controls-panel {
+            display: none;
+        }
+
+        /* Show the play button */
+        #myVideo::-webkit-media-controls-play-button {
+            display: block;
+        }
+
+        .cols-1-1,
+        img {
+            transition: all ease 0.5s;
+        }
+
+        .cols-1-1,
+        img:hover {
+            transform: scale(1.1);
+        }
+
+        .cols-1-1 {
+            z-index: 999;
+
+        }
+
+        .cols-1 {
+            margin: 0px 30px;
+        }
+
+        .rows {
+            width: 100%;
+            /* Just for demonstration */
+            overflow: scroll;
+            -ms-overflow-style: none;
+            /* Internet Explorer 10+ */
+            scrollbar-width: none;
+            /* Firefox */
+        }
+
+        .rows::-webkit-scrollbar {
+            display: none;
+            /* Safari and Chrome */
+        }
+        a{
+            text-decoration: none;
+            color: rgb(67, 67, 67);
+        }
+        </style>
+    </head>
+    <body>
+        <div class="container-fluid bg-light">
+            <!-- nav start -->
+            <div class="row">
+                <div class="col-sm-9 mx-auto">
+                    <ul style="list-style: none;" class="d-flex justify-content-between mt-2">
+                        <li>
+                            <a href="">
+                                <i class="fa-brands fa-apple"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="">Store</a>
+                        </li>
+                        <li>
+                            <a href="">mac</a>
+                        </li>
+                        <li>
+                            <a href="./ipad.html">iPad</a>
+                        </li>
+                        <li>
+                            <a href="../Apple Clone/apple4.html">iPhone</a>
+                        </li>
+                        <li>
+                            <a href="./watch.html">Watch</a>
+                        </li>
+                        <li>
+                            <a href="../airpods.html">Airpods</a>
+                        </li>
+                        <li>
+                            <a href="../Apple Website/apple.html">TV & Home</a>
+                        </li>
+                        <li>
+                            <a href="../app/demo.html">Acessories</a>
+                        </li>
+                        <li>
+                            <a href="">Entertainment</a>
+                        </li>
+                        <li>
+                            <a href="">Support</a>
+                        </li>
+                        <li>
+                            <a href="">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- nav end -->
+            <!-- watches section start -->
+            <div class="row">
+                <div class="col-sm-11 mx-auto">
+                    <img src="watchimg/watches.png" alt="" style="width: 100%;">
+                </div>
+            </div>
+            <!-- watches section end -->
+            <div class="row " style="background-color: white; height: 30px;">
+                <div class="col-sm-3"></div>
+                <div class="col-sm-6">
+                    <span style="justify-content: center;">
+                        Get 3 months of Apple Fitness+ when you buy any Apple Watch.1
+                        <a href="">Shop Apple Watch></a>
+                    </span>
+                </div>
+                <div class="col-sm-3"></div>
+            </div>
+            <div class="row bg-light" style="background-color: white; margin-top: 70px;">
+                <div class="col-sm-6">
+                    <h1 style="font-size: 80px;   margin-left: 70px;">Apple Watch</h1>
+                </div>
+                <div class="col-sm-6">
+                    <h3 style="margin-left: 250px; padding-top: 50px;">To wear it is to love it.</h3>
+                </div>
+            </div>
+            <!-- watches section end -->
+            <!-- video start -->
+            <div class="row" style="margin-top: 80px; justify-content: center; height: 40%;">
+                <div class="col-sm-10">
+                    <video
+                        id="myVideo"
+                        style="border-radius: 40px; width: 100%; "
+                        src="watchvideo/large.mp4"
+                        controls
+                        autoplay
+                        loop
+                        muted
+                    ></video>
+                </div>
+            </div>
+            <!-- video end -->
+            <!-- slider start -->
+            <div class="row" style="margin-top: 100px;">
+                <div class="col-sm-1"></div>
+                <div class="col-sm-11">
+                    <h1 style="font-size: 3rem; font-weight: bold;">Get to know Apple Watch.</h1>
+                </div>
+            </div>
+            <div class="row" style="margin-top: 100px;">
+                <div class="col-sm-12">
+                    <div class="rows " style="display: flex; justify-content: space-around;">
+                        <div class="cols-1" style="position: relative;">
+                            <div class="cols-1-1" style="position: absolute; padding: 20px; color: white;">
+                                <p style="font-size: 20px;">Fitness</p>
+                                <h3>Every move counts.</h3>
+                            </div>
+                            <img
+                                src="watchimg/s1.jpg"
+                                width="300px"
+                                style="border-radius: 30px;"
+                                alt=""
+                            >
+                        </div>
+                        <div class="cols-1" style="position: relative;">
+                            <div class="cols-1-1" style="position: absolute; padding: 20px; color: white;">
+                                <p style="font-size: 20px;">Health</p>
+                                <h3>Knows you by heart.</h3>
+                            </div>
+                            <img
+                                src="watchimg/s2.jpg"
+                                width="300px"
+                                style="border-radius: 30px;"
+                                alt=""
+                            >
+                        </div>
+                        <div class="cols-1" style="position: relative;">
+                            <div class="cols-1-1" style="position: absolute; padding: 20px;">
+                                <p style="font-size: 20px;">Connectivity</p>
+                                <h3>The right call for staying in touch.</h3>
+                            </div>
+                            <img
+                                src="watchimg/s3.jpg"
+                                width="300px"
+                                style="border-radius: 30px;"
+                                alt=""
+                            >
+                        </div>
+                        <div class="cols-1" style="position: relative;">
+                            <div class="cols-1-1" style="position: absolute; padding: 20px;">
+                                <p style="font-size: 20px;">Safety</p>
+                                <h3>
+                                    Good help is
+                                    <br>
+                                    easy to find.
+                                </h3>
+                            </div>
+                            <img
+                                src="watchimg/s4.jpg"
+                                width="300px"
+                                style="border-radius: 30px;"
+                                alt=""
+                            >
+                        </div>
+                        <div class="cols-1" style="position: relative;">
+                            <div class="cols-1-1" style="position: absolute; padding: 20px;">
+                                <p style="font-size: 20px;">Apple Watch + iPhone</p>
+                                <h3>Dynamic duo.</h3>
+                            </div>
+                            <img
+                                src="watchimg/s5.jpg"
+                                width="300px"
+                                style="border-radius: 30px;"
+                                alt=""
+                            >
+                        </div>
+                        <div class="cols-1" style="position: relative;">
+                            <div class="cols-1-1" style="position: absolute; padding: 20px;">
+                                <p style="font-size: 20px;">Personalization</p>
+                                <h3>Make it you-nique.</h3>
+                            </div>
+                            <img
+                                src="watchimg/s6.jpg"
+                                width="300px"
+                                style="border-radius: 30px;"
+                                alt=""
+                            >
+                        </div>
+                        <div class="cols-1" style="position: relative;">
+                            <div class="cols-1-1" style="position: absolute; padding: 20px;">
+                                <p style="font-size: 20px;">Adventure Ready</p>
+                                <h3>Go the Ultra mile.</h3>
+                            </div>
+                            <img
+                                src="watchimg/s8.jpg"
+                                width="300px"
+                                style="border-radius: 30px;"
+                                alt=""
+                            >
+                        </div>
+                        <div class="cols-1" style="position: relative;">
+                            <div class="cols-1-1" style="position: absolute; padding: 20px;">
+                                <p style="font-size: 20px;">Apple Watch For Your Kids</p>
+                                <h3>
+                                    Great for kids who don’t
+                                have an iPhone yet.
+                                </h3>
+                            </div>
+                            <img
+                                src="watchimg/s9.jpg"
+                                width="300px"
+                                style="border-radius: 30px;"
+                                alt=""
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- slider end -->
+            <!-- card start -->
+            <div class="row" style="margin-top: 300px;">
+                <div class="col-sm-6">
+                    <p style="margin-left: 100px; font-size: 50px; font-weight: bolder;">Explore the lineup.</p>
+                </div>
+                <div class="col-sm-6">
+                    <a style="margin-left: 400px;" href="">Compare all models></a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-1"></div>
+                <div class="col-sm-10">
+                    <div class="row">
+                        <div class="col">
+                            <div class="card" style="width: 18rem; border: none;">
+                                <img src="watchimg/w1.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h3 class="card-title" style="text-align: center;">Apple Watch SE</h3>
+                                    <p class="card-text" style="text-align: center;">
+                                        All the essentials.
+                                        <br>
+                                        Light on price.
+                                        <br>
+                                        <b>From $249 or $20.75/mo. for 12 mo.*</b>
+                                    </p>
+                                    <a href="#" class="btn btn-primary">Learn more</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card" style="width: 18rem; border: none;">
+                                <img src="watchimg/w2.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h3 class="card-title" style="text-align: center;">Apple Watch Series</h3>
+                                    <p class="card-text" style="text-align: center;">
+                                        Powerful sensors,
+                                        <br>
+                                        advanced health features.
+                                        <br>
+                                        <b>From $399 or $33.25/mo. for 12 mo.*</b>
+                                    </p>
+                                    <a href="#" class="btn btn-primary">Learn more</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card" style="width: 18rem; border: none;">
+                                <img src="watchimg/w3.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h3 class="card-title" style="text-align: center;">Apple Watch Ultra 2</h3>
+                                    <p class="card-text" style="text-align: center;">
+                                        All the essentials.
+                                        <br>
+                                        Light on price.
+                                        <br>
+                                        <b>From $249 or $20.75/mo. for 12 mo.*</b>
+                                    </p>
+                                    <a href="#" class="btn btn-primary">Learn more</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-1"></div>
+            </div>
+            <!-- card end -->
+            <hr style="margin-top: 50px;">
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="row" style="text-align: center;">
+                        <div class="col-sm-4">
+                            <img src="watchimg/f1.png" alt="">
+                            <br>
+                            <small>
+                                44mm or 40mm
+                                <br>
+                                aluminum case
+                            </small>
+                            <br>
+                            <br>
+                            <img src="watchimg/f4.png" alt="">
+                            <br>
+                            <small>
+                                Retina display
+                                <br>
+                                up to 1000 nits
+                            </small>
+                            <br>
+                            <br>
+                            <img src="watchimg/f7.png" alt="">
+                            <br>
+                            <small>
+                                S8 SiP
+                                <br>
+                                —
+                                <br>
+                                Double tap gesture not applicable
+                                <br>
+                                Siri
+                                <br>
+                                Find iPhone
+                            </small>
+                            <br>
+                            <br>
+                            <img src="watchimg/f10.png" alt="">
+                            <br>
+                            <small>
+                                —
+                                <br>
+                                ECG app not applicable
+                                <br>
+                                High and low heart rate notifications
+                                <br>
+                                Irregular rhythm notifications5
+                                <br>
+                                Low cardio fitness notifications
+                            </small>
+                            <br>
+                            <br>
+                            <img src="watchimg/f13.png" alt="">
+                            <br>
+                            <small>
+                                Up to 18 hours17
+                                <br>
+                                Low Power Mode
+                                <br>
+                                —
+                                <br>
+                            </small>
+                        </div>
+                        <div class="col-sm-4">
+                            <img src="watchimg/f2.png" alt="">
+                            <br>
+                            <small>
+                                45mm or 41mm
+                                <br>
+                                aluminum or stainless steel case
+                            </small>
+                            <br>
+                            <br>
+                            <img src="watchimg/f5.png" alt="">
+                            <br>
+                            <small>
+                                Always-On Retina display
+                                <br>
+                                up to 2000 nits
+                            </small>
+                            <br>
+                            <br>
+                            <img src="watchimg/f8.png" alt="">
+                            <br>
+                            <small>
+                                S9 SiP
+                                <br>
+                                Double tap gesture
+                                <br>
+                                Faster on-device Siri with health data access
+                                <br>
+                                Precision Finding for iPhone13
+                                <br>
+                            </small>
+                            <br>
+                            <br>
+                            <img src="watchimg/f11.png" alt="">
+                            <br>
+                            <small>
+                                ECG app4
+                                <br>
+                                High and low heart rate notifications
+                                <br>
+                                Irregular rhythm notifications5
+                                <br>
+                                Low cardio fitness notifications
+                            </small>
+                            <br>
+                            <br>
+                            <img src="watchimg/f14.png" alt="">
+                            <br>
+                            <small>
+                                Up to 18 hours18
+                                <br>
+                                Up to 36 hours in Low Power Mode18
+                                <br>
+                                Fast charging19
+                                <br>
+                            </small>
+                            <br>
+                            <br>
+                        </div>
+                        <div class="col-sm-4">
+                            <img src="watchimg/f3.png" alt="">
+                            <br>
+                            <small>
+                                49mm
+                                <br>
+                                titanium case
+                            </small>
+                            <br>
+                            <br>
+                            <img src="watchimg/f6.png" alt="">
+                            <br>
+                            <small>
+                                Always-On Retina display
+                                <br>
+                                up to 3000 nits
+                            </small>
+                            <br>
+                            <br>
+                            <img src="watchimg/f9.png" alt="">
+                            <br>
+                            <small>
+                                S9 SiP
+                                <br>
+                                Double tap gesture
+                                <br>
+                                Faster on-device Siri with health data access
+                                <br>
+                                Precision Finding for iPhone13
+                            </small>
+                            <br>
+                            <br>
+                            <img src="watchimg/f12.png" alt="">
+                            <br>
+                            <small>
+                                ECG app4
+                                <br>
+                                High and low heart rate notifications
+                                <br>
+                                Irregular rhythm notifications5
+                                <br>
+                                Low cardio fitness notifications
+                            </small>
+                            <br>
+                            <br>
+                            <img src="watchimg/f15.png" alt="">
+                            <br>
+                            <small>
+                                Up to 36 hours15
+                                <br>
+                                Up to 72 hours in Low Power Mode15
+                                <br>
+                                Fast charging20
+                            </small>
+                            <br>
+                            <br>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- studio start -->
+            <div class="row">
+                <div class="col-sm-12" style="margin-top: 50px;">
+                    <h1 style="font-size: 50px;   margin-left: 70px;">Apple&nbsp;Watch&nbsp;Studio</h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12">
+                    <img src="watchimg/studio.png" width="90%" style="margin-left: 50px; margin-top: 50px;">
+                </div>
+            </div>
+            <!-- studio end -->
+            <div class="row" style="margin-top: 100px;">
+                <div class="col-sm-8">
+                    <p style="margin-left: 80px; font-size: 50px; font-weight: bolder;">
+                        Why Apple is the best
+                        <br>
+                        place to buy Apple Watch.
+                    </p>
+                </div>
+                <div class="col-sm-4" style="margin-top: 100px;">
+                    <a style="margin-left: 200px;" href="">Shop Apple Watch></a>
+                </div>
+            </div>
+            <!-- card slider start -->
+            <div class="container">
+                <div class="rows " style="display: flex; justify-content: space-around;">
+                    <div class="cols-1" style="position: relative;">
+                        <div class="cols-1-1" style="position: absolute; padding: 20px;"></div>
+                        <img
+                            src="watchimg/s01.png"
+                            width="350px"
+                            style="border-radius: 30px;"
+                            alt=""
+                        >
+                    </div>
+                    <div class="cols-1" style="position: relative;">
+                        <div class="cols-1-1" style="position: absolute; padding: 20px;"></div>
+                        <img
+                            src="watchimg/s02.png"
+                            width="350px"
+                            style="border-radius: 30px;"
+                            alt=""
+                        >
+                    </div>
+                    <div class="cols-1" style="position: relative;">
+                        <div class="cols-1-1" style="position: absolute; padding: 20px;"></div>
+                        <img
+                            src="watchimg/s03.png"
+                            width="350px"
+                            style="border-radius: 30px;"
+                            alt=""
+                        >
+                    </div>
+                    <div class="cols-1" style="position: relative;">
+                        <div class="cols-1-1" style="position: absolute; padding: 20px;"></div>
+                        <img
+                            src="watchimg/s04.png"
+                            width="350px"
+                            style="border-radius: 30px;"
+                            alt=""
+                        >
+                    </div>
+                    <div class="cols-1" style="position: relative;">
+                        <div class="cols-1-1" style="position: absolute; padding: 20px;"></div>
+                        <img
+                            src="watchimg/s05.jpg"
+                            width="350px"
+                            style="border-radius: 30px;"
+                            alt=""
+                        >
+                    </div>
+                    <div class="cols-1" style="position: relative;">
+                        <div class="cols-1-1" style="position: absolute; padding: 20px;"></div>
+                        <img
+                            src="watchimg/s06.png"
+                            width="350px"
+                            style="border-radius: 30px;"
+                            alt=""
+                        >
+                    </div>
+                </div>
+            </div>
+            <!-- card slider end -->
+            <!-- essentials start -->
+            <div class="row" style="margin-top: 100px;">
+                <div class="col-sm-8">
+                    <p style="margin-left: 80px; font-size: 50px; font-weight: bolder;">
+                        Apple Watch essentials.
+                    </p>
+                </div>
+                <div class="col-sm-4" style="margin-top: 30px;">
+                    <a style="margin-left: 200px;" href="">All Apple Watch accessories></a>
+                </div>
+            </div>
+            <div class="row" style="justify-content: space-around; display: flex;">
+                <div class="col-sm-1"></div>
+                <div class="col-sm-4">
+                    <img src="watchimg/e1.png" alt="" style="border-radius: 20px;">
+                </div>
+                <div class="col-sm-1"></div>
+                <div class="col-sm-4">
+                    <img src="watchimg/e2.png" alt="" style="border-radius: 20px;">
+                </div>
+                <div class="col-sm-1"></div>
+            </div>
+            <!-- essentials end -->
+            <!-- made for each other start -->
+            <div class="row" style="margin-top: 100px;">
+                <div class="col-sm-8">
+                    <p style="margin-left: 80px; font-size: 50px; font-weight: bolder;">
+                        Made for each other.
+                    </p>
+                </div>
+                <div class="col-sm-4" style="margin-top: 30px;">
+                    <a style="margin-left: 200px;" href=""></a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12" style="text-align: center; margin-top: 20px;">
+                    <img src="watchimg/e3.png" alt="" style="border-radius: 30px;">
+                </div>
+            </div>
+            <!-- made for each other end -->
+            <!-- apple watch start -->
+            <div class="row bg-light" style="margin-top: 100px;">
+                <div class="col-sm-8">
+                    <p style="margin-left: 80px; font-size: 50px; font-weight: bolder;">
+                        Apple Watch
+                    </p>
+                </div>
+                <div class="col-sm-4" style="margin-top: 30px;">
+                    <a style="margin-left: 200px;" href=""></a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-1"></div>
+                <div class="col-sm-3">
+                    <small>Explore Watch</small>
+                    <br>
+                    <h3>Explore All Apple Watch</h3>
+                    <br>
+                    <h4>Apple Watch Series 9</h4>
+                    <br>
+                    <h4>
+                        <b>
+                            Apple Watch Ultra 2
+                        </h4>
+                        <br>
+                        <h4>Watch SE</h4>
+                        <br>
+                        <h4>Apple Watch Nike</h4>
+                        <br>
+                        <h4>
+                            Apple Watch Hermès
+                        </b>
+                    </h4>
+                    <br>
+                    <p>
+                        Compare Apple Watch
+                        <br>
+                        Why Apple Watch
+                    </p>
+                </div>
+                <div class="col-sm-2">
+                    <small>Shop Watch</small>
+                    <p>
+                        <b>
+                            Shop Apple Watch
+                            <br>
+                            <br>
+                            Apple Watch Studio
+                            <br>
+                            <br>
+                            Shop Watch Bands
+                            <br>
+                            <br>
+                            Apple Watch Accessories
+                            <br>
+                            <br>
+                            Apple Trade In
+                            <br>
+                            <br>
+                            Financing
+                        </b>
+                    </p>
+                </div>
+                <div class="col-sm-2">
+                    <small>More from Watch</small>
+                    <p>
+                        <b>
+                            Apple Watch Support
+                            <br>
+                            <br>
+                            AppleCare+
+                            <br>
+                            <br>
+                            watchOS 11 Preview
+                            <br>
+                            <br>
+                            Apple Watch For Your Kids
+                            <br>
+                            <br>
+                            Apps by Apple
+                            <br>
+                            <br>
+                            Apple Fitness+
+                        </b>
+                    </p>
+                </div>
+                <div class="col-sm-4"></div>
+            </div>
+            <!-- apple watch end -->
+            <!-- footer start -->
+            <footer>
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-lg-9 mx-auto px-5" style="font-size: 13px;color:rgb(102, 101, 101)">
+                            <hr>
+                            <p>* New subscribers only. $10.99/month after trial. Offer is available for new Apple Music subscribers with a new eligible device for a limited time only. Offer redemption for eligible audio devices requires connecting or pairing to an Apple device running the latest iOS or iPadOS. Offer redemption for Apple Watch requires connecting or pairing to an iPhone running the latest iOS. Offer good for three months after eligible device activation. Only one offer per Apple ID, regardless of the number of eligible devices you purchase. Plan automatically renews until cancelled. Restrictions and other terms apply.</p>
+                            <ol>
+                                <li>
+                                    Requires an iCloud account and a compatible Apple device running the latest operating system software.
+                                </li>
+                                <li>Compatible hardware and software required. Works with compatible content in supported apps. Not all content available in Dolby Atmos. iPhone with TrueDepth camera required to create a personal profile for Spatial Audio, which will sync across Apple devices running the latest operating system software, including iOS, iPadOS, macOS, and tvOS.</li>
+                                <li>Requires a compatible Apple device running the latest operating system software.</li>
+                            </ol>
+                            <p>† Apple Card Monthly Installments (ACMI) is a 0% APR payment option that is only available if you select it at checkout in the U.S. for eligible products purchased at Apple Store locations, apple.com, the Apple Store app, or by calling 1‑800‑MY‑APPLE, and is subject to credit approval and credit limit. See support.apple.com/kb/HT211204 for more information about eligible products. APR ranges may vary based on when you accepted an Apple Card. Cardholders who accept an Apple Card on and/or after February 1, 2024: Variable APRs for Apple Card, other than ACMI, range from 19.24% to 29.49% based on creditworthiness. Rates as of February 1, 2024. Existing cardholders: See your Customer Agreement for applicable rates and fee. If you buy an ACMI‑eligible product by choosing to pay in full with Apple Card (instead of using ACMI), that purchase is subject to the Apple Card variable APR, not 0% APR. Taxes and shipping on ACMI purchases are subject to the variable APR, not 0% APR. When you buy an iPhone with ACMI, you’ll need to select AT&T, T‑Mobile, or Verizon as your carrier when you check out. An iPhone purchased with ACMI is always unlocked, so you can switch carriers at any time. ACMI is not available for purchases made online at the following special stores: Apple Employee Purchase Plan; participating corporate Employee Purchase Programs; Apple at Work for small businesses; Government, and Veterans and Military Purchase Programs, or on refurbished devices. The last month’s payment for each product will be the product’s purchase price, less all other payments at the monthly payment amount. ACMI financing is subject to change at any time for any reason, including but not limited to, installment term lengths and eligible products. See support.apple.com/kb/HT211204 for information about upcoming changes to ACMI financing. See the Apple Card Customer Agreement for more information about ACMI financing.</p>
+                            <p>◊ Works with AirPods Pro (2nd generation) with the latest firmware when paired with a compatible Apple device running the latest operating system software.</p>
+                            <p>◊◊ Compatible hardware and software required. Works with compatible content in supported apps. Not all content available in Dolby Atmos. iPhone with TrueDepth camera required to create a personal profile for Spatial Audio, which will sync across Apple devices running the latest operating system software, including iOS, iPadOS, macOS, and tvOS.</p>
+                            <p>◊◊◊ AirPods (3rd generation) are sweat and water resistant for non-water sports and exercise, and they are IPX4 rated. Sweat and water resistance are not permanent conditions.</p>
+                            <p>Δ AirPods Pro (2nd generation) are dust resistant and sweat and water resistant for non-water sports and exercise, and they are IP54 rated. Dust, sweat, and water resistance are not permanent conditions.</p>
+                            <p>ΔΔ MagSafe charging requires a compatible MagSafe charger. Wireless charging requires a Qi‑certified wireless charger. AirPods (3rd generation) charging case also works with the Lightning connector. AirPods Pro (2nd generation) charging case also works with the Apple Watch charger or USB‑C connector.</p>
+                            <p>
+                                ΔΔΔ Battery life depends on device settings, environment, usage, and many other factors.
+                            </p>
+                            <p>To access and use all the features of Apple Card, you must add Apple Card to Wallet on an iPhone or iPad with the latest version of iOS or iPadOS. Update to the latest version by going to Settings > General > Software Update. Tap Download and Install.</p>
+                            <p>Available for qualifying applicants in the United States.</p>
+                            <p>Apple Card is issued by Goldman Sachs Bank USA, Salt Lake City Branch.</p>
+                            <p> you reside in the U.S. territories, please call Goldman Sachs at 877‑255‑5923 with questions about Apple Card.</p>
+                            <hr>
+                            <div class="btn-group-sm  d-inline-block">
+                                <button class="btn" type="submit">
+                                    <i class="fa-brands fa-apple"></i>
+                                </button>
+                                <button class="btn ">></button>
+                                <button class="btn ">AirPods</button>
+                            </div>
+                            <div class="row mt-3">
+                                <div class="col-lg-12 d-flex justify-content-between">
+                                    <div class="col-lg-2">
+                                        <p class="text-dark fw-bold">Shop And Learn</p>
+                                        <ul class="list-unstyled">
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Store</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Mac</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">iPAd</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">iPhone</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Watch</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Vision</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Airpods</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">TV & Home</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Air Tag</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Accessories</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Gift Card</a>
+                                            </li>
+                                        </ul>
+                                        <p class="text-dark fw-bold">Apple Wallet</p>
+                                        <ul class="list-unstyled">
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Wallet</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple cash</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-3">
+                                        <p class="text-dark fw-bold">Account Entertainment</p>
+                                        <ul class="list-unstyled">
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">
+                                                    Manage Your Apple ID
+                                                </a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Store Account</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">iCloud.com</a>
+                                            </li>
+                                        </ul>
+                                        <p class="text-dark fw-bold">Entertainment</p>
+                                        <ul class="list-unstyled">
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">
+                                                    Apple One
+                                                </a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple TV+</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Music</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Arcade</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Fitness+</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple News+</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Podcasts</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Books</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">App Store</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-2">
+                                        <p class="text-dark fw-bold">Shop And Learn</p>
+                                        <ul class="list-unstyled">
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Store</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Mac</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">iPAd</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">iPhone</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Watch</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Vision</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Airpods</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">TV & Home</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Air Tag</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Accessories</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Gift Card</a>
+                                            </li>
+                                        </ul>
+                                        <p class="text-dark fw-bold">Apple Wallet</p>
+                                        <ul class="list-unstyled">
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Wallet</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple cash</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-3 px-4">
+                                        <p class="text-dark fw-bold">Account Entertainment</p>
+                                        <ul class="list-unstyled">
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">
+                                                    Manage Your Apple ID
+                                                </a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Store Account</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">iCloud.com</a>
+                                            </li>
+                                        </ul>
+                                        <p class="text-dark fw-bold">Entertainment</p>
+                                        <ul class="list-unstyled">
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">
+                                                    Apple One
+                                                </a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple TV+</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Music</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Arcade</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Fitness+</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple News+</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Podcasts</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Books</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">App Store</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-3">
+                                        <p class="text-dark fw-bold">Account Entertainment</p>
+                                        <ul class="list-unstyled">
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">
+                                                    Manage Your Apple ID
+                                                </a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Store Account</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">iCloud.com</a>
+                                            </li>
+                                        </ul>
+                                        <p class="text-dark fw-bold">Entertainment</p>
+                                        <ul class="list-unstyled">
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">
+                                                    Apple One
+                                                </a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple TV+</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Music</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Arcade</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Fitness+</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple News+</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Podcasts</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">Apple Books</a>
+                                            </li>
+                                            <li class="mt-2">
+                                                <a href="" class="nav-link">App Store</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-7 mt-3">
+                                    <p>
+                                        More ways to shop:
+                                        <span style="text-decoration: underline;color:rgb(58, 58, 224)"> Find an Apple Store</span>
+                                        or
+                                        <span style="text-decoration: underline;color:rgb(58, 58, 224)">other retailer</span>
+                                        near you. Or call 1-800-MY-APPLE.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <hr>
+                                </div>
+                                <div class="col-lg-4 bf-danger">
+                                    <p>Copyright © 2024 Apple Inc. All rights reserved.</p>
+                                </div>
+                                <div class="col-lg-6 px-2">
+                                    <p>Privacy Policy | Terms of Use | Sales and Refunds | Legal Site | Map</p>
+                                </div>
+                                <div class="col-lg-2 me-auto">
+                                    <a href="">United States</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+            <!-- footer end -->
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+    </body>
+</html>
